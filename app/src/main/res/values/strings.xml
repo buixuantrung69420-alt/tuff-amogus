@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TUFF AMOGUS APP</string>
+    <string name="qs_tile_label">Tuff Amogus</string>
+    <string name="a11y_service_label">TUFF AMOGUS Lớp Phủ Thượng Tầng</string>
+    <string name="a11y_service_summary">Đè sọc &amp; mực lên cả Control Center, Thông báo và Màn hình khóa</string>
+    <string name="a11y_service_desc">Dùng lớp phủ Trợ năng (TYPE_ACCESSIBILITY_OVERLAY) để hiển thị sọc màn hình &amp; chảy mực đè lên trên Control Center, thanh Thông báo, thanh Trạng thái và Màn hình khóa HyperOS 4. Không đọc nội dung màn hình hay thu thập dữ liệu.</string>
+    <color name="ic_launcher_background">#F4C46C</color>
+</resources>
